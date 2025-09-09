@@ -11,9 +11,11 @@ function Navbar() {
     component = (
       <div className="w-full bg-indigo-900 text-white flex justify-center py-4">
         <div className="container flex justify-between text-lg">
-          Farmacia Gen
+          <Link to='/home' className="text-2xl font-bold">Farmacia Gen</Link>
           <div className="flex gap-4">
-            Listar Categorias
+            <Link to='/categorias' className='hover:underline'>Categorias</Link>
+            
+
           </div>
         </div>
       </div>

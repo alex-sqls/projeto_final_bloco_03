@@ -10,7 +10,7 @@ function Home() {
                             Seja Bem Vindo a nossa farmacia!
                         </h2>
                         <p className='text-xl'>
-                            Crie suas categorias de medicamentos 💊
+                            Sua categorias de medicamentos 💊
                         </p>
 
                         <div className="flex justify-around gap-4">
@@ -18,11 +18,11 @@ function Home() {
                         </div>
                     </div>
 
-                    <div className="flex justify-center ">
+                    <div className="flex justify-center items-center">
                         <img
-                            src="https://idec.org.br/sites/default/files/dicasedireitos/imagem_noticia_1_0.png"
+                            src="https://images.vexels.com/media/users/3/208407/isolated/preview/7ad2615dc81ce96bf6618e9a48ee5b3b-icone-de-sacola-de-farmacia.png"
                             alt="Imagem Representa Farmacia "
-                            className='w-2/3'
+                            className='w-2/3 h-[50vh] '
                         />
                     </div>
                 </div>
