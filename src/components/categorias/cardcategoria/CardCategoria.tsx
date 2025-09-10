@@ -13,6 +13,7 @@ function CardCategoria({categoria} : CardCategoriaProps) {
             <div>
                 <div className='p-4 '>
                     <h3 className='text-lg font-semibold uppercase'>Categoria</h3>
+                    <p>{categoria.id}</p>
                     <p>{categoria.tipoCategoria}</p>
                     
                 </div>

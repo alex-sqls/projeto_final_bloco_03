@@ -9,9 +9,9 @@ function Footer() {
   let component: ReactNode
 
     component = (
-      <div className="bg-indigo-900 text-white py-4 flex flex-col items-center gap-2">
+      <div className="bg-sky-700 hover:bg-sky-800 text-white py-4 flex flex-col items-center gap-2">
       <p className="text-sm">
-        Farmacia Generation | Copyright {data}
+        Farmacia Gen | Copyright {data}
       </p>
       <p className="text-sm">Acesse nossas redes sociais</p>
       <div className="flex gap-4">

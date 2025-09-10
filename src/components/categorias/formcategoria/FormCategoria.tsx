@@ -58,23 +58,23 @@ navigate('/categoria')
     return (
         <div className="container flex flex-col mx-auto items-cebter w-1/2 gap-4 border-s-amber-100">
             <h1 className="text-center">Cadastrar Categoria</h1>
-             <form className="flex flex-col w-1/2 gap-4"
+             <form className="flex flex-col items-center justify-center gap-4"
              onSubmit={gerarNovaCategoria}>
-            <div className="flex flex-col gap-2">
+            <div className="flex flex-col gap-2 items-center justify-center ">
             <label htmlFor="tipoCategoria"></label>
             <input
             type="text"
             placeholder="Digite uma categoria"
             name="tipoCategoria"
             required
-            className="border-2 border-slate-700 rounded p-2"
+            className="border-2 border-slate-700 rounded w-64 p-2"
             value={categoria.tipoCategoria}
             onChange={(e: ChangeEvent<HTMLInputElement>) => atualizaEstado(e)}
             />
             </div>
             <button 
             type="submit"
-            className="rounded font-bold"
+            className="rounded font-bold border-s-black hover:bg-green-400 p-2"
             >
                 {id !== undefined ? 'editar categoria' : 'cadastrar'}
             </button>
