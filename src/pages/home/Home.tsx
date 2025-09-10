@@ -1,3 +1,5 @@
+import ListaCategoria from "../../components/categorias/listacategoria/ListaCategoria"
+import ModalCategoria from "../../components/categorias/modalcategoria/ModalCategoria"
 
 
 function Home() {
@@ -14,7 +16,7 @@ function Home() {
                         </p>
 
                         <div className="flex justify-around gap-4">
-                             {/* <ModalCategoria /> */}
+                              <ModalCategoria />
                         </div>
                     </div>
 
@@ -28,7 +30,7 @@ function Home() {
                 </div>
             </div>
 
-             {/* <ListaCategoria /> */}
+              <ListaCategoria />
         </>
     )
 }
